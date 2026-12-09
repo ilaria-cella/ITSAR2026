@@ -8,7 +8,7 @@ using UnityEngine;
 public abstract class Weapon : MonoBehaviour
 {
     [SerializeField, Tooltip("Se vuoto lo cerca sull'oggetto o sui genitori")] protected AutoTargeter targeter;
-    [SerializeField] protected float damage = 10f;
+    [SerializeField] protected float damage = 30f;
     [SerializeField, Tooltip("Secondi tra due attacchi")] protected float cooldown = 1f;
 
     private float timer;
